@@ -1,8 +1,8 @@
 # FILM!
 
-Деплой: http://62.84.119.125
+Деплой: http://film-xiwes.nomorepartiessite.ru
 
-pgAdmin: http://62.84.119.125:8080
+pgAdmin: http://film-xiwes.nomorepartiessite.ru:8080
 
 # FILM!
 
