@@ -1,5 +1,11 @@
 # FILM!
 
+Деплой: http://film-xiwes.nomorepartiessite.ru
+
+pgAdmin: http://film-xiwes.nomorepartiessite.ru:8080
+
+# FILM!
+
 ## Установка
 
 ### MongoDB
